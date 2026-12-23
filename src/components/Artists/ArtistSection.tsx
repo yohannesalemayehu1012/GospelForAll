@@ -267,26 +267,26 @@ export default function ArtistSection() {
               )}
             </div>
 
-            <h3 className="mt-4 font-bold text-sm text-gray-900 dark:text-yt-text group-hover:text-[#D6A84B] transition-colors">
+            <h3 className="mt-4 font-bold text-xs sm:text-sm text-gray-900 dark:text-yt-text group-hover:text-[#D6A84B] transition-colors">
               {artist.name}
             </h3>
 
             {artist.amharic && (
-              <p className="mt-1 text-xs text-gray-500 dark:text-yt-text-secondary">
+              <p className="mt-1 text-[10px] sm:text-xs text-gray-500 dark:text-yt-text-secondary">
                 {artist.amharic}
               </p>
             )}
 
-            <p className="mt-2 text-xs text-gray-500 dark:text-yt-text-secondary">
+            <p className="mt-2 text-[10px] sm:text-xs text-gray-500 dark:text-yt-text-secondary">
               {artist.type === 'ministry'
                 ? 'Worship Ministry'
                 : 'Ethiopian Gospel'}
             </p>
 
-            <span className="mt-3 inline-flex items-center justify-center gap-1 text-xs font-semibold text-[#D6A84B]">
-              <Youtube className="w-4 h-4" />
+            <span className="mt-3 inline-flex items-center justify-center gap-1 text-[10px] sm:text-xs font-semibold text-[#D6A84B]">
+              <Youtube className="w-3 h-3 sm:w-4 sm:h-4" />
               {artist.directChannel ? 'YouTube Channel' : 'Find on YouTube'}
-              <ExternalLink className="w-3 h-3" />
+              <ExternalLink className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
             </span>
           </a>
         ))}
