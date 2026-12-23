@@ -47,10 +47,10 @@ export default function VideoModal({ video, onClose }: VideoModalProps) {
         {/* Close button */}
         <button
           onClick={onClose}
-          className="absolute -top-12 right-0 text-white hover:text-primary transition-colors"
+          className="absolute top-3 right-3 z-10 rounded-full bg-black/60 p-2 text-white hover:text-primary transition-colors"
           aria-label={t('settings.close')}
         >
-          <X className="w-8 h-8" />
+          <X className="w-6 h-6" />
         </button>
 
         {/* Video player */}
