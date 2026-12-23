@@ -1,0 +1,48 @@
+
+{
+  "categories": [
+    {
+      "id": "ethiopian-gospel",
+      "name": "Gospel",
+      "icon": "music",
+      "playlists": [
+        {
+          "id": "PLZ6afNou8CGsukdYkB0JsTFsEkQ23YH81",
+          "name": "Gospel Playlist 1"
+        },
+        {
+          "id": "PLson_gxx94UgVXafG0LYbRXhg55QHGxbe",
+          "name": "Gospel Playlist 2"
+        },
+        {
+          "id": "PLPwhC1hrjd6YI6Vvk4MkXWBnvds9HCHAo",
+          "name": "Gospel Playlist 3"
+        },
+        {
+          "id": "PLPFk6DRGoiq4",
+          "name": "Gospel Playlist 4"
+        },
+        {
+          "id": "PLPB-OCrBXAXU",
+          "name": "Gospel Playlist 5"
+        },
+        {
+          "id": "PLPwhC1hrjd6bxYzzfe3qeRsbcNLxbUi2s",
+          "name": "Gospel Playlist 6"
+        },
+        {
+          "id": "PLPwhC1hrjd6aYPlp0IGOt95UdwFnX8F2Q",
+          "name": "Gospel Playlist 7"
+        },
+        {
+          "id": "PLPwhC1hrjd6ZLDOcJlK15La7u-6qVc1cq",
+          "name": "Gospel Playlist 8"
+        },
+        {
+          "id": "PLPwhC1hrjd6ZlulNzDv1EaDmLUq3KN8q9",
+          "name": "Gospel Playlist 9"
+        }
+      ]
+    }
+  ]
+}

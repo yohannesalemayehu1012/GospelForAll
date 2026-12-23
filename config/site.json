@@ -1,0 +1,10 @@
+
+{
+  "name": "Jesus is Lord",
+  "logoPath": "/icon.png",
+  "enableSeries": true,
+  "enableTimeline": true,
+  "enableMap": false,
+  "primaryColor": "#D6A84B",
+  "defaultColorScheme": "dark"
+}
